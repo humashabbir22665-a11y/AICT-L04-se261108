@@ -1,2 +1,13 @@
-# AICT-L04-se261108
-Campus Wi-Fi Upgrade Proposal
+# Campus Wi-Fi Upgrade Proposal
+
+Group project of the Faculty of Computing.
+
+## Purpose
+Plan and document the campus Wi-Fi upgrade proposal.
+
+## Team
+Lead: Hira
+
+## Files
+- `plan.md` : project plan
+- `references.md` : sources used
